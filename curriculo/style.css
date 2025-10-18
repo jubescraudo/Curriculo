@@ -1,0 +1,123 @@
+/* ======= RESET BÁSICO ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======= ESTILO GERAL ======= */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 40px;
+}
+
+/* ======= CABEÇALHO ======= */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #555;
+  margin: 5px 0;
+}
+
+header hr {
+  width: 80px;
+  margin: 20px auto;
+  border: 2px solid #3498db;
+  border-radius: 2px;
+}
+
+/* ======= SEÇÕES ======= */
+section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  color: #3498db;
+  margin-bottom: 15px;
+  border-left: 5px solid #3498db;
+  padding-left: 10px;
+  font-size: 1.4rem;
+}
+
+/* ======= LISTAS ======= */
+ul {
+  list-style: none;
+}
+
+ul li {
+  margin-bottom: 15px;
+}
+
+/* ======= EXPERIÊNCIA E FORMAÇÃO ======= */
+.experiencia h3,
+.formacao strong {
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.experiencia em {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.experiencia p,
+.formacao li,
+.sobre p {
+  color: #555;
+}
+
+/* ======= HABILIDADES ======= */
+.habilidades ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.habilidades li {
+  background: #3498db;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+}
+
+/* ======= CONTATO ======= */
+.contato p {
+  font-size: 1rem;
+  color: #444;
+}
+
+.contato strong {
+  color: #2c3e50;
+}
+
+/* ======= RESPONSIVIDADE ======= */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+}
